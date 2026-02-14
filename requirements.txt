@@ -1,0 +1,10 @@
+gradio
+scikit-learn
+pandas
+numpy
+underthesea
+xgboost
+joblib
+matplotlib
+seaborn
+shap
